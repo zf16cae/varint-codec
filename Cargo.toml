@@ -1,0 +1,9 @@
+[package]
+name = "varint-codec"
+version = "0.1.0"
+edition = "2021"
+authors = ["zf16cae"]
+license = "MIT"
+description = "Unsigned varint encoder and decoder with a small command-line interface."
+
+[dependencies]
